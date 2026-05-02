@@ -1,4 +1,4 @@
-# cdcat
+# codcat
 
 Codon で書いた `cat` CLI です。
 
