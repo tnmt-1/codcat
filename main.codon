@@ -1,6 +1,6 @@
 import sys
 
-VERSION = "cdcat 0.0.0"
+VERSION = "codcat 0.0.0"
 
 
 class Options:
@@ -257,7 +257,7 @@ def _copy_input(path: str, options: Options, state: CopyState) -> int:
 
 def _print_help() -> None:
     """ヘルプメッセージを標準出力へ表示する"""
-    sys.stdout.write("usage: cat [OPTION]... [FILE]...\n")
+    sys.stdout.write("usage: codcat [OPTION]... [FILE]...\n")
     sys.stdout.write("Concatenate FILE(s) to standard output.\n")
     sys.stdout.write("\n")
     sys.stdout.write("  -A, --show-all           equivalent to -vET\n")

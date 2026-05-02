@@ -51,8 +51,8 @@ def _build_binary(version: str) -> int:
 
         contents = source_path.read_text(encoding="utf-8")
         updated_contents, count = re.subn(
-            r'^VERSION = "cdcat [^"]*"$',
-            f'VERSION = "cdcat {version}"',
+            r'^VERSION = "codcat [^"]*"$',
+            f'VERSION = "codcat {version}"',
             contents,
             count=1,
             flags=re.MULTILINE,
