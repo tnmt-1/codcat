@@ -4,17 +4,17 @@
 
 このリポジトリは、Codonベースの小さな `cat` CLI ツールです。ユーザー向けの使用方法やオプションの例については、[README.md](README.md) を参照してください。
 
-- [main.py](main.py) は Codon のエントリポイントであり、主要な動作を担います。
+- [main.codon](main.codon) は Codon のエントリポイントであり、主要な動作を担います。
 - [build.py](build.py) はバージョン付きのバイナリをビルドするためのファイルです。
 - [Makefile](Makefile) は、開発タスクを実行するための標準的なインターフェースです。
 
 ## 開発ルール
 
-- 通常の開発作業には `make sync`、`make format`、`make lint`、`make build`、`make check` を使用してください。Taskfile を使ったワークフローは導入しないでください。
-- [main.py](main.py) は Codon のソースコードとして扱ってください。Ruff は意図的に [main.py](main.py) を対象外に設定しているため、Ruff に関連する編集は [build.py](build.py) に対して行ってください。
-- バージョン付きバイナリをビルドする際は [build.py](build.py) に従ってください。具体的には、[main.py](main.py) を一時的な `app.py` にコピーし、その中で `VERSION` のプレースホルダーを置き換えるようにします。バージョンを注入するためだけに、追跡対象のソースコードを直接書き換えないでください。
+- 通常の開発作業には `make run`、 `make sync`、`make format`、`make lint`、`make build`、`make check` を使用してください。Taskfile を使ったワークフローは導入しないでください。
+- [main.codon](main.codon) はCodonのソースコードとして扱ってください。Ruff は意図的に [main.codon](main.codon) を対象外に設定しているため、Ruff に関連する編集は [build.py](build.py) に対して行ってください。
+- バージョン付きバイナリをビルドする際は [build.py](build.py) に従ってください。具体的には、[main.codon](main.codon) を一時的な `app.py` にコピーし、その中で `VERSION` のプレースホルダーを置き換えるようにします。バージョンを注入するためだけに、追跡対象のソースコードを直接書き換えないでください。
 - このリポジトリにおける Codon 特有の注意点として、型特化型のヘルパー内では `File.readline()`、`str.encode()`、`str.decode()` の使用を避けてください。代わりに `read()` と `splitlines(True)` を使用し、出力パスはシンプルなものにしてください。
-- 変更は最小限に抑え、[main.py](main.py) の既存の CLI 動作と整合性を保ってください。
+- 変更は最小限に抑え、[main.codon](main.codon)の既存のCLI動作と整合性を保ってください。
 
 ## 検証
 
