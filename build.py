@@ -64,7 +64,7 @@ def _build_binary(version: str) -> int:
         source_path.write_text(updated_contents, encoding="utf-8")
 
         completed = subprocess.run(
-            ["codon", "build", "-exe", "-o", str(OUTPUT_PATH), "app.py"],
+            ["codon", "build", "-release", "-o", str(OUTPUT_PATH), "app.py"],
             cwd=temp_path,
         )
         return completed.returncode
