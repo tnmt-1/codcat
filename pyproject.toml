@@ -1,0 +1,22 @@
+[project]
+name = "codcat"
+version = "0.0.1"
+description = "A small cat CLI written in Codon"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+    "ruff>=0.12.0",
+    "ty>=0.0.34",
+]
+
+[tool.ruff]
+line-length = 88
+target-version = "py314"
+extend-exclude = ["main.py"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
