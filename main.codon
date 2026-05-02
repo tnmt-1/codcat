@@ -33,16 +33,10 @@ class CopyState:
 
 
 def _write_output(data: str) -> None:
-    """出力を標準出力へ書き込む。
+    """出力を標準出力へ書き込む
 
     Args:
-        data: 標準出力へ書き込む文字列。
-
-    Returns:
-        None。
-
-    Raises:
-        なし。
+        data: 標準出力へ書き込む文字列
     """
     sys.stdout.write(data)
 
